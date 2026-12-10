@@ -2,7 +2,7 @@
 
 A small Python research agent that answers Arabic questions using Arabic Wikipedia. Built for the DEV Sentry Agent Tracing Challenge. The repo includes the earlier implementations so you can reproduce the comparison.
 
-[Watch or download the 34-second demo](demo.mp4) to see the sample mode and the live-source failure case.
+[Watch or download the 34-second demo](https://github.com/rihletthaka/arabic-wiki-agent/releases/tag/v0.1.0-demo) to see the sample mode and the live-source failure case.
 
 ## Run it
 
